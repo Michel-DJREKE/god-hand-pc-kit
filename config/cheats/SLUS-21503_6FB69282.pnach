@@ -1,0 +1,18 @@
+gametitle=God Hand (NTSC-U) [SLUS-21503]
+
+[Vie infinie]
+author=PSX Data Center (raw codes)
+description=La barre de vie ne descend plus.
+patch=1,EE,2012C290,extended,00000000
+
+[Jauge de tension infinie]
+description=Jauge de tension toujours pleine.
+patch=1,EE,205CB004,extended,43C80000
+
+[Orbes de roulette infinis]
+description=Les orbes de pouvoir (roulette) restent pleins.
+patch=1,EE,20568778,extended,01010101
+
+[Or infini]
+description=999 999 pieces d'or.
+patch=1,EE,205686F0,extended,000F423F

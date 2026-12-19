@@ -1,0 +1,10 @@
+# Ne jamais publier de jeu ni de BIOS
+*.iso
+*.chd
+*.cso
+*.zso
+*.bin
+*.rom0
+*.7z
+*.zip
+*.rar
